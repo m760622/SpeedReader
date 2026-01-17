@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Speed Reader",
+  "description": "A rapid serial visual presentation (RSVP) speed reading application powered by Gemini for OCR and text processing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
